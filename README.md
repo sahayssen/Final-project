@@ -22,7 +22,7 @@ I imported the scraped data into (this)[https://docs.google.com/spreadsheets/d/1
 The notebooks output the following spreadsheet:
 - incarcerated_deaths.csv 
 
-To see the larger analysis I did with older prison death data click (here) [https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing]. 
+To see the larger analysis I did with older prison death data click [here](https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing). 
 
 Please note: Because this analysis/investigation is ongoing, I'm restricting access to the doc to people with a @journalis,.cuny.edu email address. 
 
