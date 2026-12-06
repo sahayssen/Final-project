@@ -14,7 +14,7 @@ The notebook final.ipynb scrapes the following website:
 This website contains up-to-date records of New York state prison deaths for 2026. The scraper exports the data into a .csv file.
 
 ### Part 2:
-I imported the scraped data into [https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing](this) Google Sheet, where I imported death data from previous years. I accessed this data through the Correctional Association of New York. In combining the 2026 data with older data I was able to look at the following questions: 
+I imported the scraped data into (this)[https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing] Google Sheet, where I imported death data from previous years. I accessed this data through the Correctional Association of New York. In combining the 2026 data with older data I was able to look at the following questions: 
 - Which facilities have the most deaths? 
 - How have the number of deaths in prison changed over the years? 
 
@@ -22,7 +22,7 @@ I imported the scraped data into [https://docs.google.com/spreadsheets/d/1FAJ6pd
 The notebooks output the following spreadsheet:
 - incarcerated_deaths.csv 
 
-To see the larger analysis I did with older prison death data click [https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing](here). 
+To see the larger analysis I did with older prison death data click (here) [https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing]. 
 
 Please note: Because this analysis/investigation is ongoing, I'm restricting access to the doc to people with a @journalis,.cuny.edu email address. 
 
