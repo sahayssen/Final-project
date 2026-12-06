@@ -14,9 +14,12 @@ The notebook final.ipynb scrapes the following website:
 This website contains up-to-date records of New York state prison deaths for 2026. The scraper exports the data into a .csv file.
 
 ### Part 2:
-I imported the scraped data into [this](https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing) Google Sheet, where I imported death data from previous years. I accessed this data through the Correctional Association of New York. In combining the 2026 data with older data I was able to look at the following questions: 
+I imported the scraped data into [this sheet](https://docs.google.com/spreadsheets/d/1FAJ6pdSjaWo8s7HYaWctjmzi6mwHK2LsiIUwcp9QDcs/edit?usp=sharing) Google Sheet, where I imported death data from previous years. I accessed this data through the [Correctional Association of New York](https://www.correctionalassociation.org/data/dashboard-deaths-in-custody). In combining the 2026 data with older data I was able to look at the following questions: 
 - Which facilities have the most deaths? 
 - How have the number of deaths in prison changed over the years? 
+
+### Part 3: 
+I wanted to create a map of where the facilities are where these deaths are happening as part of my analysis. I used data from a [2020 New York Times investigation](https://github.com/nytimes/covid-19-data/blob/e3ea15b9cac90d69de12063c3150a71ad1e6ae8b/prisons/facilities.csv) to build the map alongside data I already had. That is included in the Google Sheet with the larger death analysis. However after I initially downloaded the data I loaded it into [this](https://docs.google.com/spreadsheets/d/1wL6ZmhmSrkj1VrGn1_xtjVy40lrkqV60pL0PZr7F6Sk/edit?usp=sharing) sheet where I editied it to just New York prisons. 
 
 ## Outputs
 The notebooks output the following spreadsheet:
